@@ -1,0 +1,35 @@
+<html>
+<head>
+<title>Animation</title>
+<style>
+body{
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+}
+</style>
+</head>
+<body background="animationbg.jpg">
+
+<!-- Background Audio (will start after click) -->
+<audio id="bg-audio" loop>
+  <source src="race_audio.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+  // Wait for the first click anywhere on the page
+  document.addEventListener("click", function() {
+    var audio = document.getElementById("bg-audio");
+    audio.play();
+  }, { once: true });
+</script>
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<marquee direction="right" scrollamount="15">
+  <img src="animationb.gif" width="22%" />&emsp;&emsp;&emsp;
+  <img src="animationa.gif" width="11%" />&emsp;&emsp;
+</marquee>
+
+</body>
+</html>
